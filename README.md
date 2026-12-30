@@ -4,7 +4,7 @@
 >
 > 上传简历 → AI 提炼亮点 → 精准筛选岗位 → 智能沟通跟进 → 投递数据复盘。把重复繁琐的事交给工具，把时间留给面试和选择。
 
-- **当前版本**：1.0.0
+- **当前版本**：1.0.1
 - **作者**：VAH
 - **许可证**：GPL-3.0-or-later（GNU General Public License v3.0 or later）
 - **适用站点**：`https://www.liepin.com/*`、`https://c.liepin.com/*`
@@ -15,7 +15,7 @@
 
 ### 同系列脚本
 
-- **AI-猎聘海投助手**（本项目）：[Greasy Fork](https://greasyfork.org/zh-CN/scripts?q=AI-%E7%8C%8E%E8%81%98%E6%B5%B7%E6%8A%95%E5%8A%A9%E6%89%8B) · [ScriptCat](https://scriptcat.org/zh-CN/script-show-page?keyword=AI-%E7%8C%8E%E8%81%98%E6%B5%B7%E6%8A%95%E5%8A%A9%E6%89%8B)
+- **AI-猎聘海投助手**（本项目）：[Greasy Fork](https://greasyfork.org/zh-CN/scripts/613712-ai-%E7%8C%8E%E8%81%98%E6%B5%B7%E6%8A%95%E5%8A%A9%E6%89%8B) · [ScriptCat](https://scriptcat.org/zh-CN/script-show-page/9923)
 - **AI-BOSS直聘海投助手**（BOSS直聘）：[Greasy Fork](https://greasyfork.org/zh-CN/scripts/611004-ai-boss%E6%B5%B7%E6%8A%95%E5%8A%A9%E6%89%8B) · [ScriptCat](https://scriptcat.org/zh-CN/script-show-page/9655)
 - **AI-智联招聘海投助手**（智联招聘）：[Greasy Fork](https://greasyfork.org/zh-CN/scripts/611163-ai-%E6%99%BA%E8%81%94%E6%B5%B7%E6%8A%95%E5%8A%A9%E6%89%8B) · [ScriptCat](https://scriptcat.org/zh-CN/script-show-page/9670)
 
@@ -560,6 +560,12 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 ---
 
 ## 更新日志
+
+### 1.0.1（2026-12-30）
+
+- 更新：友情链接与文档补充 Greasy Fork / ScriptCat 正式脚本页面地址，支持 Greasy Fork 从 GitHub `greasyfork` 分支自动同步更新
+- 新增：Greasy Fork、ScriptCat 页面加入 AI-猎聘海投助手链接，完善同系列脚本入口
+
 
 ### 1.0.0（2026-12-30）
 
